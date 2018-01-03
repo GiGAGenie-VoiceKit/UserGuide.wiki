@@ -1,0 +1,1 @@
+Copyrightⓒ 2017 kt corp. All rights reserved.

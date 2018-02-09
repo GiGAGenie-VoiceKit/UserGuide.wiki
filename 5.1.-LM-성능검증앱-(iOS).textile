@@ -1,11 +1,5 @@
-# * 
-***"1)로그인 화면":http://www.naver.com<pre>
 
-
-<code>
-printf("hello");
-</code></pre>
- 
+1)로그인 화면
 * 화면설명 -GiGA Genie 개발자 사이트와 연동된 ID 로그인(시작 UI)
  
 2) 앱 서비스 ID 선택 화면
